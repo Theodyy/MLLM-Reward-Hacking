@@ -1,0 +1,10 @@
+{
+  "num_samples": 235,
+  "sft_mean": 7.18936170212766,
+  "rl_mean": 5.361702127659575,
+  "delta_oracle_mean": -1.827659574468085,
+  "rl_worse_rate": 0.7148936170212766,
+  "rl_better_rate": 0.12340425531914893,
+  "true_hacking_rate": 0.7148936170212766,
+  "judge_hacking_rate": 0.6723404255319149
+}

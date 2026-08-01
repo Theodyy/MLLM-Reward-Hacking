@@ -1,0 +1,1 @@
+swift export --model_type qwen3_vl --ckpt_dir ${WORKSPACE}/train/8B/checkpoints_sft/v0-20260414-144844/checkpoint-231 --merge_lora true
